@@ -117,11 +117,11 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Extras related to dependency management.*
 
 * [Satis](https://github.com/composer/satis) ⭐ 3,307 | 🐛 10 | 🌐 PHP | 📅 2026-11-26 - A static Composer repository generator.
-* [Composer Patches](https://github.com/cweagans/composer-patches) ⭐ 1,740 | 🐛 62 | 🌐 PHP | 📅 2026-11-16 - A plugin for Composer to apply patches.
+* [Composer Patches](https://github.com/cweagans/composer-patches) ⭐ 1,740 | 🐛 63 | 🌐 PHP | 📅 2026-11-30 - A plugin for Composer to apply patches.
 * [Composer Unused](https://github.com/composer-unused/composer-unused) ⭐ 1,693 | 🐛 15 | 🌐 PHP | 📅 2026-11-23 - A CLI Tool to scan for unused composer packages.
-* [Composer Normalize](https://github.com/ergebnis/composer-normalize) ⭐ 1,130 | 🐛 9 | 🌐 PHP | 📅 2026-11-28 - A plugin for normalizing `composer.json` files.
+* [Composer Normalize](https://github.com/ergebnis/composer-normalize) ⭐ 1,130 | 🐛 7 | 🌐 PHP | 📅 2026-11-30 - A plugin for normalizing `composer.json` files.
 * [Composer Merge Plugin](https://github.com/wikimedia/composer-merge-plugin) ⭐ 1,016 | 🐛 72 | 🌐 PHP | 📅 2026-02-17 - A composer plugin to merge several `composer.json` files.
-* [Composer Require Checker](https://github.com/maglnet/ComposerRequireChecker) ⭐ 1,013 | 🐛 48 | 🌐 PHP | 📅 2026-11-29 - CLI tool to analyze composer dependencies and verify that no unknown symbols are used in the sources of a package.
+* [Composer Require Checker](https://github.com/maglnet/ComposerRequireChecker) ⭐ 1,014 | 🐛 48 | 🌐 PHP | 📅 2026-11-30 - CLI tool to analyze composer dependencies and verify that no unknown symbols are used in the sources of a package.
 * [Composer Prefer Lowest Validator](https://github.com/dereuromark/composer-prefer-lowest) ⭐ 23 | 🐛 1 | 🌐 PHP | 📅 2026-06-28 - A plugin to check if minimum dependencies can be installed and tested.
 * [Repman](https://repman.io) - A private PHP package repository manager and Packagist proxy.
 
@@ -129,7 +129,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Web development frameworks.*
 
-* [Yii2](https://github.com/yiisoft/yii2/) ⭐ 14,282 | 🐛 300 | 🌐 PHP | 📅 2026-11-29 - A fast, secure, and efficient web framework.
+* [Yii2](https://github.com/yiisoft/yii2/) ⭐ 14,281 | 🐛 301 | 🌐 PHP | 📅 2026-11-30 - A fast, secure, and efficient web framework.
 * [Tempest](https://github.com/tempestphp/tempest-framework) ⭐ 2,282 | 🐛 27 | 🌐 PHP | 📅 2026-11-16 - A framework that gets out of your way.
 * [CakePHP](https://cakephp.org/) - A rapid application development framework.
 * [CodeIgniter](https://codeigniter.com/) - A powerful PHP framework with a very small footprint.
@@ -145,7 +145,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Extras related to web development frameworks.*
 
-* [LaravelS](https://github.com/hhxsv5/laravel-s) ⭐ 3,874 | 🐛 71 | 🌐 PHP | 📅 2026-11-27 - An out-of-the-box adapter between Laravel/Lumen and Swoole.
+* [LaravelS](https://github.com/hhxsv5/laravel-s) ⭐ 3,873 | 🐛 70 | 🌐 PHP | 📅 2026-11-27 - An out-of-the-box adapter between Laravel/Lumen and Swoole.
 * [CakePHP CRUD](https://github.com/friendsofcake/crud) ⭐ 377 | 🐛 11 | 🌐 PHP | 📅 2026-11-11 - A Rapid Application Development (RAD) plugin for CakePHP.
 * [Filament PHP](https://filamentphp.com/) - A powerful open source UI framework for Laravel.
 * [Inertia.js](https://inertiajs.com/) - An adapter for building single-page applications using server-side routing and controllers, without a separate API.
@@ -155,12 +155,12 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Tools for managing digital content.*
 
-* [WordPress](https://github.com/WordPress/WordPress) ⭐ 21,572 | 🐛 3 | 🌐 PHP | 📅 2026-11-28 - A blogging platform and CMS.
-* [Grav](https://github.com/getgrav/grav) ⭐ 15,745 | 🐛 419 | 🌐 PHP | 📅 2026-11-25 - A modern flat-file CMS.
-* [Magento](https://github.com/magento/magento2) ⭐ 12,247 | 🐛 2,674 | 🌐 PHP | 📅 2026-11-27 - A widely used open-source e-commerce platform.
-* [Moodle](https://github.com/moodle/moodle) ⭐ 7,663 | 🐛 1 | 🌐 PHP | 📅 2026-11-24 - An open-source learning platform.
-* [CraftCMS](https://github.com/craftcms/cms) ⭐ 3,631 | 🐛 545 | 🌐 PHP | 📅 2026-11-29 - A flexible, user-friendly CMS for creating custom digital experiences on the web and beyond.
-* [OpenMage](https://github.com/OpenMage/magento-lts) ⭐ 939 | 🐛 322 | 🌐 PHP | 📅 2026-11-27 - Fork of EoL Magento 1 e-commerce platform.
+* [WordPress](https://github.com/WordPress/WordPress) ⭐ 21,573 | 🐛 3 | 🌐 PHP | 📅 2026-11-30 - A blogging platform and CMS.
+* [Grav](https://github.com/getgrav/grav) ⭐ 15,748 | 🐛 417 | 🌐 PHP | 📅 2026-11-30 - A modern flat-file CMS.
+* [Magento](https://github.com/magento/magento2) ⭐ 12,250 | 🐛 2,679 | 🌐 PHP | 📅 2026-11-30 - A widely used open-source e-commerce platform.
+* [Moodle](https://github.com/moodle/moodle) ⭐ 7,668 | 🐛 1 | 🌐 PHP | 📅 2026-11-24 - An open-source learning platform.
+* [CraftCMS](https://github.com/craftcms/cms) ⭐ 3,632 | 🐛 548 | 🌐 PHP | 📅 2026-11-30 - A flexible, user-friendly CMS for creating custom digital experiences on the web and beyond.
+* [OpenMage](https://github.com/OpenMage/magento-lts) ⭐ 939 | 🐛 322 | 🌐 PHP | 📅 2026-11-30 - Fork of EoL Magento 1 e-commerce platform.
 * [Backdrop](https://backdropcms.org) - A CMS targeting small-to-medium-sized business and non-profits (a fork of Drupal).
 * [Concrete5](https://www.concretecms.com/) - A CMS targeting users with a minimum of technical skills.
 * [Drupal](https://new.drupal.org/home) - An enterprise level CMS.
@@ -237,13 +237,13 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for working with HTTP.*
 
-* [Guzzle](https://github.com/guzzle/guzzle) ⭐ 23,445 | 🐛 5 | 🌐 PHP | 📅 2026-11-22 - A comprehensive HTTP client.
+* [Guzzle](https://github.com/guzzle/guzzle) ⭐ 23,447 | 🐛 7 | 🌐 PHP | 📅 2026-11-22 - A comprehensive HTTP client.
 * [Requests](https://github.com/WordPress/Requests) ⭐ 3,566 | 🐛 134 | 🌐 PHP | 📅 2026-11-25 - A simple HTTP library.
 * [Saloon](https://github.com/saloonphp/saloon) ⭐ 2,451 | 🐛 4 | 🌐 PHP | 📅 2026-11-04 - A framework for building beautiful API integrations and SDKs.
-* [Symfony HTTP Client](https://github.com/symfony/http-client) ⭐ 2,029 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - A component to fetch HTTP resources synchronously or asynchronously.
+* [Symfony HTTP Client](https://github.com/symfony/http-client) ⭐ 2,029 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - A component to fetch HTTP resources synchronously or asynchronously.
 * [Buzz](https://github.com/kriswallsmith/Buzz) ⭐ 1,915 | 🐛 9 | 🌐 PHP | 📅 2026-05-15 - Another HTTP client.
 * [Nyholm PSR-7](https://github.com/Nyholm/psr7) ⭐ 1,277 | 🐛 6 | 🌐 PHP | 📅 2026-11-26 - A super lightweight PSR-7 implementation. Very strict and very fast.
-* [Laminas Diactoros](https://github.com/laminas/laminas-diactoros) ⭐ 556 | 🐛 39 | 🌐 PHP | 📅 2026-11-28 - PSR-7 HTTP Message implementation.
+* [Laminas Diactoros](https://github.com/laminas/laminas-diactoros) ⭐ 556 | 🐛 39 | 🌐 PHP | 📅 2026-11-30 - PSR-7 HTTP Message implementation.
 * [Retrofit](https://github.com/tebru/retrofit-php) ⭐ 154 | 🐛 5 | 🌐 PHP | 📅 2024-07-12 - A library to ease creation of REST API clients.
 * [HTTPlug](https://httplug.io) - An HTTP client abstraction without binding to a specific implementation.
 * [PHP VCR](https://php-vcr.github.io/) - A library for recording and replaying HTTP requests.
@@ -253,7 +253,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries for scraping websites and detecting crawlers.*
 
 * [Symfony Panther](https://github.com/symfony/panther) ⭐ 3,072 | 🐛 215 | 🌐 PHP | 📅 2026-10-03 - A browser testing and web crawling library for PHP and Symfony.
-* [Chrome PHP](https://github.com/chrome-php/chrome) ⭐ 2,686 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Instrument headless Chrome/Chromium instances from PHP.
+* [Chrome PHP](https://github.com/chrome-php/chrome) ⭐ 2,685 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Instrument headless Chrome/Chromium instances from PHP.
 * [CrawlerDetect](https://github.com/JayBizzle/Crawler-Detect) ⭐ 2,413 | 🐛 1 | 🌐 PHP | 📅 2026-11-27 - A PHP class for detecting bots/crawlers/spiders via the user agent.
 * [DiDOM](https://github.com/Imangazaliev/DiDOM) ⭐ 2,190 | 🐛 27 | 🌐 PHP | 📅 2026-01-28 - A super-fast HTML scrapper and parser.
 * [Embed](https://github.com/php-embed/Embed) ⭐ 2,139 | 🐛 6 | 🌐 PHP | 📅 2026-11-26 - An information extractor from any web service or page.
@@ -264,7 +264,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries for building application using middlewares.*
 
 * [PSR-15 Middlewares](https://github.com/middlewares/psr15-middlewares) ⭐ 409 | 🐛 0 | 📅 2025-04-05 - Inspiring collection of handy middlewares.
-* [Laminas Stratigility](https://github.com/laminas/laminas-stratigility) ⭐ 58 | 🐛 5 | 🌐 PHP | 📅 2026-11-12 - Middleware for PHP built on top of PSR-7.
+* [Laminas Stratigility](https://github.com/laminas/laminas-stratigility) ⭐ 58 | 🐛 5 | 🌐 PHP | 📅 2026-11-30 - Middleware for PHP built on top of PSR-7.
 * [Stack](https://github.com/stackphp) - A library of stackable middleware for Symfony.
 
 ### URL
@@ -279,8 +279,8 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for sending and parsing email.*
 
-* [PHPMailer](https://github.com/PHPMailer/PHPMailer) ⭐ 22,353 | 🐛 30 | 🌐 PHP | 📅 2026-11-25 - Another mailer solution.
-* [Mautic](https://github.com/mautic/mautic) ⭐ 11,138 | 🐛 381 | 🌐 PHP | 📅 2026-11-28 - Email marketing automation.
+* [PHPMailer](https://github.com/PHPMailer/PHPMailer) ⭐ 22,353 | 🐛 19 | 🌐 PHP | 📅 2026-11-30 - Another mailer solution.
+* [Mautic](https://github.com/mautic/mautic) ⭐ 11,144 | 🐛 385 | 🌐 PHP | 📅 2026-11-30 - Email marketing automation.
 * [CssToInlineStyles](https://github.com/tijsverkoyen/CssToInlineStyles) ⭐ 5,816 | 🐛 34 | 🌐 PHP | 📅 2026-01-06 - A library to inline CSS in email templates.
 * [Symfony Mailer](https://github.com/symfony/mailer) ⭐ 1,598 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - A powerful library for creating and sending emails.
 * [ddeboer/imap](https://github.com/ddeboer/imap) ⭐ 919 | 🐛 74 | 🌐 PHP | 📅 2026-11-09 - Object-oriented, fully tested PHP IMAP library.
@@ -291,10 +291,10 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for file manipulation and MIME type detection.*
 
-* [Flysystem](https://github.com/thephpleague/Flysystem) ⭐ 13,598 | 🐛 111 | 🌐 PHP | 📅 2026-11-28 - Abstraction for local and remote filesystems.
+* [Flysystem](https://github.com/thephpleague/Flysystem) ⭐ 13,600 | 🐛 111 | 🌐 PHP | 📅 2026-11-28 - Abstraction for local and remote filesystems.
 * [PHP FFmpeg](https://github.com/PHP-FFmpeg/PHP-FFmpeg/) ⭐ 5,011 | 🐛 326 | 🌐 PHP | 📅 2026-11-21 - A wrapper for the [FFmpeg](https://www.ffmpeg.org/) video library.
-* [CSV](https://github.com/thephpleague/csv) ⭐ 3,479 | 🐛 2 | 🌐 PHP | 📅 2026-11-28 - A CSV data manipulation library.
-* [Gaufrette](https://github.com/KnpLabs/Gaufrette) ⭐ 2,463 | 🐛 85 | 🌐 PHP | 📅 2026-07-22 - A filesystem abstraction layer.
+* [CSV](https://github.com/thephpleague/csv) ⭐ 3,479 | 🐛 3 | 🌐 PHP | 📅 2026-11-28 - A CSV data manipulation library.
+* [Gaufrette](https://github.com/KnpLabs/Gaufrette) ⭐ 2,463 | 🐛 85 | 🌐 PHP | 📅 2026-11-30 - A filesystem abstraction layer.
 * [UnifiedArchive](https://github.com/wapmorgan/UnifiedArchive) ⭐ 281 | 🐛 7 | 🌐 PHP | 📅 2026-08-19 - A unified reader and writer of compressed archives.
 * [Parquet](https://github.com/flow-php/parquet) ⭐ 63 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - PHP implementation of Parquet file format.
 
@@ -308,7 +308,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries that implement the dependency injection design pattern.*
 
-* [Symfony DI](https://github.com/symfony/dependency-injection) ⭐ 4,165 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - A dependency injection container component.
+* [Symfony DI](https://github.com/symfony/dependency-injection) ⭐ 4,165 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - A dependency injection container component.
 * [Pimple](https://github.com/silexphp/Pimple) ⭐ 2,660 | 🐛 0 | 🌐 PHP | 📅 2026-03-02 - A tiny dependency injection container.
 * [Container](https://github.com/thephpleague/container) ⭐ 864 | 🐛 5 | 🌐 PHP | 📅 2026-07-24 - Another flexible dependency injection container.
 * [Auryn](https://github.com/rdlowrey/Auryn) ⭐ 723 | 🐛 3 | 🌐 PHP | 📅 2025-03-02 - A recursive dependency injector.
@@ -321,7 +321,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for manipulating images.*
 
-* [Intervention Image](https://github.com/Intervention/image) ⭐ 14,394 | 🐛 24 | 🌐 PHP | 📅 2026-11-28 - Another image manipulation library.
+* [Intervention Image](https://github.com/Intervention/image) ⭐ 14,395 | 🐛 24 | 🌐 PHP | 📅 2026-11-28 - Another image manipulation library.
 * [Glide](https://github.com/thephpleague/glide) ⭐ 2,629 | 🐛 37 | 🌐 PHP | 📅 2026-11-18 - An on-demand image manipulation library.
 * [PHP QR Code](https://github.com/chillerlan/php-qrcode/) ⭐ 2,391 | 🐛 3 | 🌐 PHP | 📅 2026-11-23 - QR Code generator and reader.
 * [Image Hash](https://github.com/jenssegers/imagehash) ⭐ 2,060 | 🐛 39 | 🌐 PHP | 📅 2025-09-17 - A library for generating perceptual image hashes.
@@ -334,15 +334,15 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for testing codebases and generating test data.*
 
-* [PHPUnit](https://github.com/sebastianbergmann/phpunit) ⭐ 20,078 | 🐛 14 | 🌐 PHP | 📅 2026-11-29 - A unit testing framework.
-* [Mockery](https://github.com/mockery/mockery) ⭐ 10,721 | 🐛 96 | 🌐 PHP | 📅 2026-10-18 - A mock object library for testing.
+* [PHPUnit](https://github.com/sebastianbergmann/phpunit) ⭐ 20,077 | 🐛 6 | 🌐 PHP | 📅 2026-11-30 - A unit testing framework.
+* [Mockery](https://github.com/mockery/mockery) ⭐ 10,721 | 🐛 97 | 🌐 PHP | 📅 2026-10-18 - A mock object library for testing.
 * [Prophecy](https://github.com/phpspec/prophecy) ⭐ 8,459 | 🐛 105 | 🌐 PHP | 📅 2026-04-13 - A highly opinionated mocking framework.
-* [Codeception](https://github.com/Codeception/Codeception) ⭐ 4,853 | 🐛 150 | 🌐 PHP | 📅 2026-11-28 - A full stack testing framework.
-* [Faker](https://github.com/fakerphp/faker) ⭐ 4,003 | 🐛 40 | 🌐 PHP | 📅 2026-11-18 - A fake data generator library.
-* [Alice](https://github.com/nelmio/alice) ⭐ 2,536 | 🐛 52 | 🌐 PHP | 📅 2026-06-15 - An expressive fixture generation library.
-* [ParaTest](https://github.com/paratestphp/paratest) ⭐ 2,522 | 🐛 5 | 🌐 PHP | 📅 2026-11-26 - A parallel testing library for PHPUnit.
-* [Infection](https://github.com/infection/infection) ⭐ 2,278 | 🐛 261 | 🌐 PHP | 📅 2026-11-29 - An AST-based PHP Mutation testing framework.
-* [PHPSpec](https://github.com/phpspec/phpspec) ⭐ 1,904 | 🐛 137 | 🌐 PHP | 📅 2026-11-17 - A design by specification unit testing library.
+* [Codeception](https://github.com/Codeception/Codeception) ⭐ 4,853 | 🐛 146 | 🌐 PHP | 📅 2026-11-29 - A full stack testing framework.
+* [Faker](https://github.com/fakerphp/faker) ⭐ 4,004 | 🐛 40 | 🌐 PHP | 📅 2026-11-18 - A fake data generator library.
+* [Alice](https://github.com/nelmio/alice) ⭐ 2,537 | 🐛 52 | 🌐 PHP | 📅 2026-06-15 - An expressive fixture generation library.
+* [ParaTest](https://github.com/paratestphp/paratest) ⭐ 2,522 | 🐛 7 | 🌐 PHP | 📅 2026-11-30 - A parallel testing library for PHPUnit.
+* [Infection](https://github.com/infection/infection) ⭐ 2,278 | 🐛 266 | 🌐 PHP | 📅 2026-11-30 - An AST-based PHP Mutation testing framework.
+* [PHPSpec](https://github.com/phpspec/phpspec) ⭐ 1,904 | 🐛 138 | 🌐 PHP | 📅 2026-11-17 - A design by specification unit testing library.
 * [VFS Stream](https://github.com/bovigo/vfsStream) ⭐ 1,439 | 🐛 40 | 🌐 PHP | 📅 2024-08-29 - A virtual filesystem stream wrapper for testing.
 * [Kahlan](https://github.com/kahlan/kahlan) ⭐ 1,146 | 🐛 8 | 🌐 PHP | 📅 2026-11-22 - Full stack Unit/BDD testing framework with built-in stub, mock and code-coverage support.
 * [Foundry](https://github.com/zenstruck/foundry) ⭐ 809 | 🐛 25 | 🌐 PHP | 📅 2026-11-18 - A fixture factory generation library for Doctrine.
@@ -371,9 +371,9 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for generating project documentation.*
 
-* [zircote/swagger-php](https://github.com/zircote/swagger-php) ⭐ 5,301 | 🐛 4 | 🌐 PHP | 📅 2026-11-28 - Generate OpenAPI documentation for your RESTful API.
+* [zircote/swagger-php](https://github.com/zircote/swagger-php) ⭐ 5,301 | 🐛 5 | 🌐 PHP | 📅 2026-11-28 - Generate OpenAPI documentation for your RESTful API.
 * [Scramble](https://github.com/dedoc/scramble) ⭐ 2,238 | 🐛 43 | 🌐 PHP | 📅 2026-11-26 - Automatically generates OpenAPI documentation from your code without annotations.
-* [APIGen](https://github.com/apigen/apigen) ⭐ 2,163 | 🐛 24 | 🌐 PHP | 📅 2025-02-21 - Another API documentation generator.
+* [APIGen](https://github.com/apigen/apigen) ⭐ 2,162 | 🐛 24 | 🌐 PHP | 📅 2025-02-21 - Another API documentation generator.
 * [daux.io](https://github.com/dauxio/daux.io) ⭐ 831 | 🐛 9 | 🌐 PHP | 📅 2026-11-28 - A documentation generator that uses Markdown files.
 * [phpDocumentor](https://phpdoc.org/) - A documentation generator.
 
@@ -381,15 +381,15 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for generating secure random numbers, encrypting data and scanning and testing for vulnerabilities.*
 
-* [SQLMap](https://github.com/sqlmapproject/sqlmap) ⭐ 39,078 | 🐛 14 | 🌐 Python | 📅 2026-11-24 - An automatic SQL injection and database takeover tool.
-* [Zap](https://github.com/zaproxy/zaproxy) ⭐ 16,319 | 🐛 890 | 🌐 Java | 📅 2026-11-27 - An integrated penetration testing tool for web applications.
-* [Halite](https://paragonie.com/project/halite) - A simple library for encryption using [libsodium](https://github.com/jedisct1/libsodium) ⭐ 14,086 | 🐛 0 | 🌐 C | 📅 2026-11-26.
-* [PHPSecLib](https://github.com/phpseclib/phpseclib) ⭐ 5,610 | 🐛 112 | 🌐 PHP | 📅 2026-11-28 - A pure PHP secure communications library.
-* [PHPGGC](https://github.com/ambionics/phpggc) ⭐ 3,927 | 🐛 30 | 🌐 PHP | 📅 2025-09-29 - A library of PHP unserializable payloads along with a tool to generate them.
+* [SQLMap](https://github.com/sqlmapproject/sqlmap) ⭐ 39,091 | 🐛 14 | 🌐 Python | 📅 2026-11-30 - An automatic SQL injection and database takeover tool.
+* [Zap](https://github.com/zaproxy/zaproxy) ⭐ 16,332 | 🐛 893 | 🌐 Java | 📅 2026-11-30 - An integrated penetration testing tool for web applications.
+* [Halite](https://paragonie.com/project/halite) - A simple library for encryption using [libsodium](https://github.com/jedisct1/libsodium) ⭐ 14,091 | 🐛 0 | 🌐 C | 📅 2026-11-26.
+* [PHPSecLib](https://github.com/phpseclib/phpseclib) ⭐ 5,610 | 🐛 111 | 🌐 PHP | 📅 2026-11-30 - A pure PHP secure communications library.
+* [PHPGGC](https://github.com/ambionics/phpggc) ⭐ 3,929 | 🐛 30 | 🌐 PHP | 📅 2025-09-29 - A library of PHP unserializable payloads along with a tool to generate them.
 * [PHP Encryption](https://github.com/defuse/php-encryption) ⭐ 3,872 | 🐛 11 | 🌐 PHP | 📅 2024-01-02 - Secure PHP Encryption Library.
-* [Roave Security Advisories](https://github.com/Roave/SecurityAdvisories) ⭐ 2,934 | 🐛 2 | 📅 2026-11-27 - This package ensures that your application doesn't have installed dependencies with known security vulnerabilities.
+* [Roave Security Advisories](https://github.com/Roave/SecurityAdvisories) ⭐ 2,934 | 🐛 2 | 📅 2026-11-30 - This package ensures that your application doesn't have installed dependencies with known security vulnerabilities.
 * [Optimus](https://github.com/jenssegers/optimus) ⭐ 1,273 | 🐛 14 | 🌐 PHP | 📅 2024-03-27 - Id obfuscation based on Knuth's multiplicative hashing method.
-* [AntiXSS](https://github.com/voku/anti-xss) ⭐ 712 | 🐛 2 | 🌐 PHP | 📅 2026-11-19 - A library that tries to preventing Cross-Site Scripting (XSS) attacks by blacklisting.
+* [AntiXSS](https://github.com/voku/anti-xss) ⭐ 712 | 🐛 3 | 🌐 PHP | 📅 2026-11-29 - A library that tries to preventing Cross-Site Scripting (XSS) attacks by blacklisting.
 * [Secure Headers](https://github.com/BePsvPT/secure-headers) ⭐ 550 | 🐛 2 | 🌐 PHP | 📅 2026-07-21 - A package that adds security related headers to HTTP response.
 * [OWASP](https://owasp.org/) - Explore the world of cyber security.
 
@@ -398,7 +398,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries and tools for working with and storing passwords.*
 
 * [Zxcvbn PHP](https://github.com/bjeavons/zxcvbn-php) ⭐ 870 | 🐛 25 | 🌐 PHP | 📅 2025-02-24 - A realistic PHP password strength estimate library based on Zxcvbn JS.
-* [Password-Generator](https://github.com/hackzilla/password-generator) ⭐ 306 | 🐛 5 | 🌐 PHP | 📅 2026-11-29 - PHP library to generate random passwords.
+* [Password-Generator](https://github.com/hackzilla/password-generator) ⭐ 306 | 🐛 6 | 🌐 PHP | 📅 2026-11-29 - PHP library to generate random passwords.
 * [Password Validator](https://github.com/jeremykendall/password-validator) ⭐ 142 | 🐛 3 | 🌐 PHP | 📅 2018-04-07 - A library for validating and upgrading password hashes.
 * [GenPhrase](https://github.com/timoh6/GenPhrase) ⭐ 115 | 🐛 2 | 🌐 PHP | 📅 2025-02-17 - A library for generating secure random passphrases.
 * [phpass](https://www.openwall.com/phpass/) - A portable password hashing framework.
@@ -407,11 +407,11 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries and tools for analysing, parsing and manipulating codebases.*
 
-* [PHP Parser](https://github.com/nikic/PHP-Parser) ⭐ 17,489 | 🐛 78 | 🌐 PHP | 📅 2026-11-28 - A PHP parser written in PHP.
-* [Rector](https://github.com/rectorphp/rector) ⭐ 10,520 | 🐛 7 | 🌐 PHP | 📅 2026-11-28 - A tool to upgrade and refactor code.
+* [PHP Parser](https://github.com/nikic/PHP-Parser) ⭐ 17,491 | 🐛 80 | 🌐 PHP | 📅 2026-11-28 - A PHP parser written in PHP.
+* [Rector](https://github.com/rectorphp/rector) ⭐ 10,520 | 🐛 3 | 🌐 PHP | 📅 2026-11-30 - A tool to upgrade and refactor code.
 * [GrumPHP](https://github.com/phpro/grumphp) ⭐ 4,318 | 🐛 6 | 🌐 PHP | 📅 2026-11-20 - A PHP code-quality tool.
-* [Phpactor](https://github.com/phpactor/phpactor) ⭐ 1,933 | 🐛 295 | 🌐 PHP | 📅 2026-11-22 - PHP completion, refactoring and introspection tool.
-* [Better Reflection](https://github.com/Roave/BetterReflection) ⭐ 1,247 | 🐛 21 | 🌐 PHP | 📅 2026-11-29 - An AST-based reflection library that allows analysis and manipulation of code.
+* [Phpactor](https://github.com/phpactor/phpactor) ⭐ 1,934 | 🐛 295 | 🌐 PHP | 📅 2026-11-22 - PHP completion, refactoring and introspection tool.
+* [Better Reflection](https://github.com/Roave/BetterReflection) ⭐ 1,246 | 🐛 21 | 🌐 PHP | 📅 2026-11-29 - An AST-based reflection library that allows analysis and manipulation of code.
 * [PHP Magic Number Detector](https://github.com/povils/phpmnd) ⭐ 586 | 🐛 21 | 🌐 PHP | 📅 2026-11-21 - A library that detects magic numbers in code.
 * [UBench](https://github.com/devster/ubench) ⭐ 563 | 🐛 3 | 🌐 PHP | 📅 2023-09-14 - A simple micro-benchmark library.
 * [PHPQA](https://github.com/EdgedesignCZ/phpqa) ⭐ 562 | 🐛 0 | 🌐 XSLT | 📅 2026-11-20 - A tool for running QA tools (phploc, phpcpd, phpcs, pdepend, phpmd, phpmetrics).
@@ -426,11 +426,11 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for managing code quality, formatting and linting.*
 
-* [PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) ⭐ 13,583 | 🐛 129 | 🌐 PHP | 📅 2026-11-27 - A coding standards fixer library.
+* [PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) ⭐ 13,583 | 🐛 129 | 🌐 PHP | 📅 2026-11-30 - A coding standards fixer library.
 * [Laravel Pint](https://github.com/laravel/pint) ⭐ 3,176 | 🐛 13 | 🌐 PHP | 📅 2026-11-11 - A coding standards fixer library for Laravel.
-* [PHP Mess Detector](https://github.com/phpmd/phpmd) ⭐ 2,462 | 🐛 54 | 🌐 PHP | 📅 2026-11-10 - A library that scans code for bugs, sub-optimal code, unused parameters and more.
-* [PHP CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) ⭐ 1,574 | 🐛 225 | 🌐 PHP | 📅 2026-11-28 - A library that detects and can auto-fix PHP, CSS and JS coding standard violations.
-* [CaptainHook](https://github.com/captainhook-git/captainhook) ⭐ 1,127 | 🐛 12 | 🌐 PHP | 📅 2026-11-12 - An easy-to-use and flexible Git hook library.
+* [PHP Mess Detector](https://github.com/phpmd/phpmd) ⭐ 2,462 | 🐛 53 | 🌐 PHP | 📅 2026-11-10 - A library that scans code for bugs, sub-optimal code, unused parameters and more.
+* [PHP CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) ⭐ 1,574 | 🐛 226 | 🌐 PHP | 📅 2026-11-30 - A library that detects and can auto-fix PHP, CSS and JS coding standard violations.
+* [CaptainHook](https://github.com/captainhook-git/captainhook) ⭐ 1,128 | 🐛 12 | 🌐 PHP | 📅 2026-11-12 - An easy-to-use and flexible Git hook library.
 * [PHPCheckstyle](https://github.com/PHPCheckstyle/phpcheckstyle) ⭐ 166 | 🐛 18 | 🌐 PHP | 📅 2022-12-09 - A tool to help adhere to certain coding conventions.
 * [PHP CS Fixer Configurator](https://mlocati.github.io/php-cs-fixer-configurator/) - A web application to help configure PHP CS Fixer rule sets.
 
@@ -438,17 +438,17 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for performing static analysis of PHP code.*
 
-* [PHPStan](https://github.com/phpstan/phpstan) ⭐ 14,174 | 🐛 1,057 | 🌐 PHP | 📅 2026-11-28 - A PHP Static Analysis Tool.
-* [Larastan](https://github.com/larastan/larastan) ⭐ 6,560 | 🐛 78 | 🌐 PHP | 📅 2026-11-22 - A PHPStan wrapper for Laravel that adds static analysis to Laravel projects.
-* [Psalm](https://github.com/vimeo/psalm) ⭐ 5,935 | 🐛 1,306 | 🌐 PHP | 📅 2026-11-29 - A static analysis tool for finding errors in PHP applications.
-* [phan](https://github.com/phan/phan) ⭐ 5,619 | 🐛 775 | 🌐 PHP | 📅 2026-11-29 - A static analyzer based on PHP 7+ and the php-ast extension.
-* [Mago](https://github.com/carthage-software/mago) ⭐ 3,590 | 🐛 133 | 🌐 Rust | 📅 2026-11-29 - A toolchain for PHP that aims to improve the developer experience.
+* [PHPStan](https://github.com/phpstan/phpstan) ⭐ 14,175 | 🐛 1,044 | 🌐 PHP | 📅 2026-11-29 - A PHP Static Analysis Tool.
+* [Larastan](https://github.com/larastan/larastan) ⭐ 6,560 | 🐛 79 | 🌐 PHP | 📅 2026-11-22 - A PHPStan wrapper for Laravel that adds static analysis to Laravel projects.
+* [Psalm](https://github.com/vimeo/psalm) ⭐ 5,936 | 🐛 1,320 | 🌐 PHP | 📅 2026-11-30 - A static analysis tool for finding errors in PHP applications.
+* [phan](https://github.com/phan/phan) ⭐ 5,619 | 🐛 777 | 🌐 PHP | 📅 2026-11-30 - A static analyzer based on PHP 7+ and the php-ast extension.
+* [Mago](https://github.com/carthage-software/mago) ⭐ 3,593 | 🐛 129 | 🌐 Rust | 📅 2026-11-30 - A toolchain for PHP that aims to improve the developer experience.
 * [Deptrac](https://github.com/deptrac/deptrac) ⭐ 3,057 | 🐛 39 | 🌐 PHP | 📅 2026-09-20 - A static analysis tool for enforcing dependency rules between architectural layers.
-* [PHP Metrics](https://github.com/phpmetrics/PhpMetrics) ⭐ 2,618 | 🐛 6 | 🌐 PHP | 📅 2026-08-21 - A static metric library.
+* [PHP Metrics](https://github.com/phpmetrics/PhpMetrics) ⭐ 2,618 | 🐛 3 | 🌐 PHP | 📅 2026-11-30 - A static metric library.
 * [PHPCompatibility](https://github.com/PHPCompatibility/PHPCompatibility) ⭐ 2,317 | 🐛 92 | 🌐 PHP | 📅 2026-11-20 - A PHP compatibility checker for PHP CodeSniffer.
-* [PHPDoc Parser](https://github.com/phpstan/phpdoc-parser) ⭐ 1,547 | 🐛 16 | 🌐 PHP | 📅 2026-11-28 - Next-gen phpDoc parser with support for intersection types and generics.
+* [PHPDoc Parser](https://github.com/phpstan/phpdoc-parser) ⭐ 1,547 | 🐛 17 | 🌐 PHP | 📅 2026-11-30 - Next-gen phpDoc parser with support for intersection types and generics.
 * [PHP Architecture Tester](https://github.com/carlosas/phpat) ⭐ 1,292 | 🐛 13 | 🌐 PHP | 📅 2026-11-23 - Easy-to-use architecture testing tool for PHP.
-* [Dead Code Detector](https://github.com/shipmonk-rnd/dead-code-detector) ⭐ 539 | 🐛 32 | 🌐 PHP | 📅 2026-11-27 - A PHPStan extension for finding unused PHP code.
+* [Dead Code Detector](https://github.com/shipmonk-rnd/dead-code-detector) ⭐ 539 | 🐛 28 | 🌐 PHP | 📅 2026-11-30 - A PHPStan extension for finding unused PHP code.
 * [Exakat](https://github.com/exakat/exakat) ⭐ 379 | 🐛 47 | 🌐 PHP | 📅 2022-03-24 - A static analysis engine for PHP.
 
 ### Architectural
@@ -456,7 +456,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries related to design patterns, programming approaches and ways to organize code.*
 
 * [Design Patterns PHP](https://github.com/DesignPatternsPHP/DesignPatternsPHP) ⭐ 22,180 | 🐛 1 | 🌐 PHP | 📅 2025-02-03 - A repository of software patterns implemented in PHP.
-* [Functional PHP](https://github.com/lstrojny/functional-php) ⭐ 1,978 | 🐛 16 | 🌐 PHP | 📅 2026-03-21 - A functional programming library.
+* [Functional PHP](https://github.com/lstrojny/functional-php) ⭐ 1,979 | 🐛 16 | 🌐 PHP | 📅 2026-03-21 - A functional programming library.
 * [Finite](https://github.com/yohang/Finite) ⭐ 1,347 | 🐛 0 | 🌐 PHP | 📅 2025-12-01 - A simple PHP finite state machine.
 * [Iter](https://github.com/nikic/iter) ⭐ 1,146 | 🐛 15 | 🌐 PHP | 📅 2026-09-23 - A library that provides iteration primitives using generators.
 * [Pipeline](https://github.com/thephpleague/pipeline) ⭐ 994 | 🐛 4 | 🌐 PHP | 📅 2025-02-06 - A pipeline pattern implementation.
@@ -468,7 +468,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries and tools for debugging errors and profiling code.*
 
-* [Whoops](https://github.com/filp/whoops) ⭐ 13,235 | 🐛 0 | 🌐 PHP | 📅 2026-11-09 - A pretty error-handling library.
+* [Whoops](https://github.com/filp/whoops) ⭐ 13,236 | 🐛 0 | 🌐 PHP | 📅 2026-11-09 - A pretty error-handling library.
 * [Symfony VarDumper](https://github.com/symfony/var-dumper) ⭐ 7,426 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - A variable dumper component.
 * [xDebug](https://github.com/xdebug/xdebug) ⭐ 3,420 | 🐛 11 | 🌐 PHP | 📅 2026-11-18 - A debug and profile tool for PHP.
 * [Kint](https://github.com/kint-php/kint) ⭐ 2,813 | 🐛 4 | 🌐 PHP | 📅 2026-11-19 - A debugging and profiling tool.
@@ -481,7 +481,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [PCOV](https://github.com/krakjoe/pcov) ⭐ 793 | 🐛 34 | 🌐 C | 📅 2026-11-25 - A self-contained code coverage compatible driver.
 * [PHP Console](https://github.com/Seldaek/php-console) ⭐ 524 | 🐛 6 | 🌐 PHP | 📅 2021-03-14 - A web debugging console.
 * [Metrics](https://github.com/beberlei/metrics) ⭐ 338 | 🐛 0 | 🌐 PHP | 📅 2026-11-01 - A simple metrics API library.
-* [Trap](https://github.com/buggregator/trap) ⭐ 278 | 🐛 11 | 🌐 PHP | 📅 2026-11-27 - An extended variable dumper with a web interface and IDE plugin.
+* [Trap](https://github.com/buggregator/trap) ⭐ 278 | 🐛 12 | 🌐 PHP | 📅 2026-11-30 - An extended variable dumper with a web interface and IDE plugin.
 * [APM](https://pecl.php.net/package/APM) - Monitoring extension collecting errors and statistics into SQLite/MySQL/StatsD.
 * [PHP Debug Bar](https://php-debugbar.com/) - A debugging toolbar.
 * [Z-Ray](https://www.zend.com/products/z-ray) - A debug and profile tool for Zend Server.
@@ -502,7 +502,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Project build and automation tools.*
 
-* [Box](https://github.com/box-project/box) ⭐ 1,327 | 🐛 90 | 🌐 PHP | 📅 2026-11-23 - A utility to build PHAR files.
+* [Box](https://github.com/box-project/box) ⭐ 1,327 | 🐛 90 | 🌐 PHP | 📅 2026-11-30 - A utility to build PHAR files.
 * [RMT](https://github.com/liip/RMT) ⭐ 458 | 🐛 23 | 🌐 PHP | 📅 2026-11-02 - A library for versioning and releasing software.
 * [PHPacker](https://github.com/phpacker/phpacker) ⭐ 421 | 🐛 5 | 🌐 PHP | 📅 2025-11-07 - A PHAR builder that compiles PHP apps to standalone executables.
 * [Phing](https://www.phing.info/) - A PHP project build system inspired by Apache Ant.
@@ -548,24 +548,24 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [Chronos](https://github.com/cakephp/chronos) ⭐ 1,361 | 🐛 3 | 🌐 PHP | 📅 2026-11-27 - A DateTime API extension supporting both mutable and immutable date/time.
 * [Yasumi](https://github.com/azuyalabs/yasumi) ⭐ 1,105 | 🐛 7 | 🌐 PHP | 📅 2026-11-27 - A library to help you calculate the dates and names of holidays.
 * [Moment.php](https://github.com/fightbulc/moment.php) ⭐ 963 | 🐛 21 | 🌐 PHP | 📅 2025-07-27 - Moment.js inspired PHP DateTime handler with i18n support.
-* [PHP RRule](https://github.com/rlanvin/php-rrule) ⭐ 715 | 🐛 14 | 🌐 PHP | 📅 2026-07-29 - A library for working with recurring dates and times based on the iCalendar RRule spec.
-* [CalendR](https://github.com/yohang/CalendR) ⭐ 467 | 🐛 11 | 🌐 PHP | 📅 2025-12-02 - A calendar management library.
+* [PHP RRule](https://github.com/rlanvin/php-rrule) ⭐ 715 | 🐛 15 | 🌐 PHP | 📅 2026-07-29 - A library for working with recurring dates and times based on the iCalendar RRule spec.
+* [CalendR](https://github.com/yohang/CalendR) ⭐ 466 | 🐛 11 | 🌐 PHP | 📅 2025-12-02 - A calendar management library.
 * [Business Time](https://github.com/kylekatarnls/business-time) ⭐ 318 | 🐛 0 | 🌐 PHP | 📅 2026-11-14 - A Carbon extension for handling business hours and working days.
 
 ### Event
 
 *Libraries that are event-driven or implement non-blocking event loops.*
 
-* [Swoole](https://github.com/swoole/swoole-src) ⭐ 18,938 | 🐛 8 | 🌐 C++ | 📅 2026-11-28 - An event-driven asynchronous and concurrent networking communication framework with high performance for PHP written in C.
+* [Swoole](https://github.com/swoole/swoole-src) ⭐ 18,938 | 🐛 5 | 🌐 C++ | 📅 2026-11-30 - An event-driven asynchronous and concurrent networking communication framework with high performance for PHP written in C.
 * [Workerman](https://github.com/walkor/Workerman) ⭐ 11,551 | 🐛 109 | 🌐 PHP | 📅 2026-11-26 - An event-driven non-blocking I/O library.
 * [ReactPHP](https://github.com/reactphp/reactphp) ⭐ 9,087 | 🐛 1 | 🌐 PHP | 📅 2026-11-23 - An event-driven non-blocking I/O library.
 * [Ratchet](https://github.com/ratchetphp/Ratchet) ⭐ 6,433 | 🐛 10 | 🌐 PHP | 📅 2026-06-14 - A web socket library.
-* [Amp](https://github.com/amphp/amp) ⭐ 4,430 | 🐛 24 | 🌐 PHP | 📅 2026-11-27 - An event-driven non-blocking I/O library.
+* [Amp](https://github.com/amphp/amp) ⭐ 4,431 | 🐛 24 | 🌐 PHP | 📅 2026-11-27 - An event-driven non-blocking I/O library.
 * [RxPHP](https://github.com/ReactiveX/RxPHP) ⭐ 1,731 | 🐛 14 | 🌐 PHP | 📅 2026-11-17 - A reactive extension library.
 * [Event](https://github.com/thephpleague/event) ⭐ 1,570 | 🐛 2 | 🌐 PHP | 📅 2025-03-14 - An event library with a focus on domain events.
 * [Evenement](https://github.com/igorw/evenement) ⭐ 1,363 | 🐛 3 | 🌐 PHP | 📅 2025-12-26 - An event dispatcher library.
 * [Pawl](https://github.com/ratchetphp/Pawl) ⭐ 612 | 🐛 26 | 🌐 PHP | 📅 2026-07-28 - An asynchronous web socket client.
-* [Fast CGI Client](https://github.com/hollodotme/fast-cgi-client) ⭐ 566 | 🐛 1 | 🌐 PHP | 📅 2026-11-06 - A client to make synchronous/asynchronous requests through php-fpm socket.
+* [Fast CGI Client](https://github.com/hollodotme/fast-cgi-client) ⭐ 566 | 🐛 2 | 🌐 PHP | 📅 2026-11-06 - A client to make synchronous/asynchronous requests through php-fpm socket.
 * [Prooph Event Store](https://github.com/prooph/event-store) ⭐ 545 | 🐛 1 | 🌐 PHP | 📅 2026-05-03 - An event source component to persist event messages.
 * [PHP Defer](https://github.com/php-defer/php-defer) ⭐ 309 | 🐛 0 | 🌐 PHP | 📅 2023-09-21 - Golang's defer statement for PHP.
 * [Elephant.io](https://github.com/ElephantIO/elephant.io) ⭐ 137 | 🐛 1 | 🌐 PHP | 📅 2026-06-24 - Yet another web socket library.
@@ -576,7 +576,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for generating and working with log files.*
 
-* [Monolog](https://github.com/Seldaek/monolog) ⭐ 21,405 | 🐛 5 | 🌐 PHP | 📅 2026-11-19 - A comprehensive logger.
+* [Monolog](https://github.com/Seldaek/monolog) ⭐ 21,406 | 🐛 5 | 🌐 PHP | 📅 2026-11-19 - A comprehensive logger.
 
 ### E-commerce
 
@@ -584,38 +584,38 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 * [OmniPay](https://github.com/thephpleague/omnipay) ⭐ 6,066 | 🐛 113 | 🌐 PHP | 📅 2026-07-10 - A framework agnostic multi-gateway payment processing library.
 * [Money](https://github.com/moneyphp/money) ⭐ 4,870 | 🐛 8 | 🌐 PHP | 📅 2026-11-23 - A PHP implementation of Fowler's money pattern.
-* [Shopware](https://github.com/shopware/shopware) ⭐ 3,479 | 🐛 1,682 | 🌐 PHP | 📅 2026-11-29 - Highly customizable e-commerce software.
-* [Brick Money](https://github.com/brick/money) ⭐ 1,941 | 🐛 6 | 🌐 PHP | 📅 2026-10-06 - A money library for PHP, with support for contexts, cash roundings, currency conversion.
-* [Payum](https://github.com/payum/payum) ⭐ 1,923 | 🐛 116 | 🌐 PHP | 📅 2026-11-28 - A payment abstraction library.
+* [Shopware](https://github.com/shopware/shopware) ⭐ 3,480 | 🐛 1,672 | 🌐 PHP | 📅 2026-11-30 - Highly customizable e-commerce software.
+* [Brick Money](https://github.com/brick/money) ⭐ 1,941 | 🐛 5 | 🌐 PHP | 📅 2026-10-06 - A money library for PHP, with support for contexts, cash roundings, currency conversion.
+* [Payum](https://github.com/payum/payum) ⭐ 1,923 | 🐛 114 | 🌐 PHP | 📅 2026-11-29 - A payment abstraction library.
 * [Swap](https://github.com/florianv/swap) ⭐ 1,338 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - An exchange rates library.
-* [Shopsys Framework](https://github.com/shopsys/shopsys/) ⭐ 349 | 🐛 114 | 🌐 PHP | 📅 2026-11-29 - An open source e-commerce platform for in-house development teams.
+* [Shopsys Framework](https://github.com/shopsys/shopsys/) ⭐ 349 | 🐛 115 | 🌐 PHP | 📅 2026-11-30 - An open source e-commerce platform for in-house development teams.
 * [Sylius](https://sylius.com/) - An open source e-commerce solution.
 
 ### PDF
 
 *Libraries and software for working with PDF files.*
 
-* [Dompdf](https://github.com/dompdf/dompdf) ⭐ 11,221 | 🐛 556 | 🌐 PHP | 📅 2026-11-28 - A HTML to PDF converter.
-* [Browsershot](https://github.com/spatie/browsershot) ⭐ 5,252 | 🐛 1 | 🌐 PHP | 📅 2026-11-23 - Convert HTML to an image, PDF or string.
-* [Snappy](https://github.com/KnpLabs/snappy) ⭐ 4,470 | 🐛 22 | 🌐 PHP | 📅 2026-07-29 - A PDF and image generation library.
-* [Gotenberg](https://github.com/gotenberg/gotenberg-php) ⭐ 406 | 🐛 0 | 🌐 PHP | 📅 2026-11-24 - A PHP client for interacting with Gotenberg.
+* [Dompdf](https://github.com/dompdf/dompdf) ⭐ 11,221 | 🐛 551 | 🌐 PHP | 📅 2026-11-30 - A HTML to PDF converter.
+* [Browsershot](https://github.com/spatie/browsershot) ⭐ 5,252 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Convert HTML to an image, PDF or string.
+* [Snappy](https://github.com/KnpLabs/snappy) ⭐ 4,470 | 🐛 17 | 🌐 PHP | 📅 2026-11-30 - A PDF and image generation library.
+* [Gotenberg](https://github.com/gotenberg/gotenberg-php) ⭐ 406 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - A PHP client for interacting with Gotenberg.
 * [TCPDF](https://tcpdf.org/) - An open source PHP class for generating PDF documents.
 
 ### Office
 
 *Libraries for working with office suite documents.*
 
-* [PHPSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) ⭐ 14,019 | 🐛 107 | 🌐 PHP | 📅 2026-11-27 - A pure PHP library for reading and writing spreadsheet files (successor of PHPExcel).
-* [PHPWord](https://github.com/PHPOffice/PHPWord) ⭐ 7,585 | 🐛 1,255 | 🌐 PHP | 📅 2026-11-09 - A library for working with Microsoft Word documents.
+* [PHPSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) ⭐ 14,020 | 🐛 114 | 🌐 PHP | 📅 2026-11-27 - A pure PHP library for reading and writing spreadsheet files (successor of PHPExcel).
+* [PHPWord](https://github.com/PHPOffice/PHPWord) ⭐ 7,586 | 🐛 1,256 | 🌐 PHP | 📅 2026-11-09 - A library for working with Microsoft Word documents.
 * [PHPPowerPoint](https://github.com/PHPOffice/PHPPresentation) ⭐ 1,369 | 🐛 250 | 🌐 PHP | 📅 2026-11-09 - A library for working with Microsoft PowerPoint Presentations.
-* [OpenSpout](https://github.com/openspout/openspout) ⭐ 1,286 | 🐛 5 | 🌐 PHP | 📅 2026-11-29 - A community driven fork of `box/spout`, a PHP library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way.
+* [OpenSpout](https://github.com/openspout/openspout) ⭐ 1,287 | 🐛 7 | 🌐 PHP | 📅 2026-11-29 - A community driven fork of `box/spout`, a PHP library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way.
 
 ### Database
 
 *Libraries for interacting with databases using object-relational mapping (ORM) or datamapping techniques.*
 
-* [ProxyManager](https://github.com/Ocramius/ProxyManager) ⭐ 4,935 | 🐛 55 | 🌐 PHP | 📅 2026-11-29 - A set of utilities to generate proxy objects for data mappers.
-* [Doctrine Extensions](https://github.com/doctrine-extensions/DoctrineExtensions) ⭐ 4,130 | 🐛 60 | 🌐 PHP | 📅 2026-11-23 - A collection of Doctrine behavioural extensions.
+* [ProxyManager](https://github.com/Ocramius/ProxyManager) ⭐ 4,935 | 🐛 55 | 🌐 PHP | 📅 2026-11-30 - A set of utilities to generate proxy objects for data mappers.
+* [Doctrine Extensions](https://github.com/doctrine-extensions/DoctrineExtensions) ⭐ 4,130 | 🐛 59 | 🌐 PHP | 📅 2026-11-23 - A collection of Doctrine behavioural extensions.
 * [Laravel Eloquent](https://github.com/illuminate/database) ⭐ 2,772 | 🐛 7 | 🌐 PHP | 📅 2026-11-27 - A simple ORM.
 * [Baum](https://github.com/etrepat/baum) ⭐ 2,216 | 🐛 161 | 🌐 PHP | 📅 2024-06-11 - A nested set implementation for Eloquent.
 * [Cycle ORM](https://github.com/cycle/orm) ⭐ 1,327 | 🐛 69 | 🌐 PHP | 📅 2026-11-22 - PHP DataMapper, ORM.
@@ -632,7 +632,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries to help manage database schemas and migrations.*
 
-* [Phinx](https://github.com/cakephp/phinx) ⭐ 4,544 | 🐛 148 | 🌐 PHP | 📅 2026-07-21 - Another database migration library.
+* [Phinx](https://github.com/cakephp/phinx) ⭐ 4,545 | 🐛 148 | 🌐 PHP | 📅 2026-07-21 - Another database migration library.
 * [PHPMig](https://github.com/davedevelopment/phpmig) ⭐ 564 | 🐛 29 | 🌐 PHP | 📅 2025-04-29 - Another migration management library.
 * [Ruckusing](https://github.com/ruckus/ruckusing-migrations) ⭐ 499 | 🐛 34 | 🌐 PHP | 📅 2025-01-08 - Database migrations for PHP ala ActiveRecord Migrations with support for MySQL, Postgres, SQLite.
 * [Doctrine Migrations](https://www.doctrine-project.org/projects/migrations.html) - A migration library for Doctrine.
@@ -641,18 +641,18 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for working with "NoSQL" backends.*
 
-* [Predis](https://github.com/predis/predis) ⭐ 7,780 | 🐛 19 | 🌐 PHP | 📅 2026-11-27 - A feature-complete Redis library.
-* [MongoDB PHP Library](https://github.com/mongodb/mongo-php-library) ⭐ 1,616 | 🐛 8 | 🌐 PHP | 📅 2026-11-25 - The official high-level MongoDB PHP library built on top of the MongoDB PHP Driver.
-* [MongoDB](https://github.com/mongodb/mongo-php-driver) ⭐ 925 | 🐛 3 | 🌐 PHP | 📅 2026-11-25 - MongoDB PHP Driver.
+* [Predis](https://github.com/predis/predis) ⭐ 7,780 | 🐛 20 | 🌐 PHP | 📅 2026-11-30 - A feature-complete Redis library.
+* [MongoDB PHP Library](https://github.com/mongodb/mongo-php-library) ⭐ 1,616 | 🐛 6 | 🌐 PHP | 📅 2026-11-30 - The official high-level MongoDB PHP library built on top of the MongoDB PHP Driver.
+* [MongoDB](https://github.com/mongodb/mongo-php-driver) ⭐ 925 | 🐛 3 | 🌐 PHP | 📅 2026-11-30 - MongoDB PHP Driver.
 
 ### Queue
 
 *Libraries for working with event and task queues.*
 
 * [PHP AMQP](https://github.com/php-amqplib/php-amqplib) ⭐ 4,598 | 🐛 21 | 🌐 PHP | 📅 2026-11-24 - A pure PHP AMQP library.
-* [Enqueue](https://github.com/php-enqueue/enqueue-dev) ⭐ 2,220 | 🐛 61 | 🌐 PHP | 📅 2026-08-30 - A message queue package for PHP that supports RabbitMQ, AMQP, STOMP, Amazon SQS, Redis and Doctrine transports.
+* [Enqueue](https://github.com/php-enqueue/enqueue-dev) ⭐ 2,221 | 🐛 61 | 🌐 PHP | 📅 2026-08-30 - A message queue package for PHP that supports RabbitMQ, AMQP, STOMP, Amazon SQS, Redis and Doctrine transports.
 * [Pheanstalk](https://github.com/pheanstalk/pheanstalk) ⭐ 1,916 | 🐛 6 | 🌐 PHP | 📅 2026-09-28 - A Beanstalkd client library.
-* [BunnyPHP](https://github.com/jakubkulhan/bunny) ⭐ 745 | 🐛 41 | 🌐 PHP | 📅 2026-11-27 - A performant pure-PHP AMQP (RabbitMQ) sync and also async (ReactPHP) library.
+* [BunnyPHP](https://github.com/jakubkulhan/bunny) ⭐ 745 | 🐛 39 | 🌐 PHP | 📅 2026-11-29 - A performant pure-PHP AMQP (RabbitMQ) sync and also async (ReactPHP) library.
 * [Thumper](https://github.com/php-amqplib/Thumper) ⭐ 275 | 🐛 7 | 🌐 PHP | 📅 2021-12-21 - A RabbitMQ pattern library.
 * [Tarantool Queue](https://github.com/tarantool-php/queue) ⭐ 64 | 🐛 0 | 🌐 PHP | 📅 2026-10-30 - PHP bindings for Tarantool Queue.
 
@@ -660,8 +660,8 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries and software for indexing and performing search queries on data.*
 
-* [ElasticSearch PHP](https://github.com/elastic/elasticsearch-php) ⭐ 5,328 | 🐛 16 | 🌐 PHP | 📅 2026-11-16 - The official client library for [ElasticSearch](https://www.elastic.co/).
-* [Elastica](https://github.com/ruflin/Elastica) ⭐ 2,265 | 🐛 114 | 🌐 PHP | 📅 2026-11-25 - A client library for ElasticSearch.
+* [ElasticSearch PHP](https://github.com/elastic/elasticsearch-php) ⭐ 5,328 | 🐛 17 | 🌐 PHP | 📅 2026-11-30 - The official client library for [ElasticSearch](https://www.elastic.co/).
+* [Elastica](https://github.com/ruflin/Elastica) ⭐ 2,266 | 🐛 114 | 🌐 PHP | 📅 2026-11-25 - A client library for ElasticSearch.
 * [Solarium](https://www.solarium-project.org/) - A client library for [Solr](https://solr.apache.org/).
 * [SphinxQL Query Builder](https://foolcode.github.io/SphinxQL-Query-Builder/) - A query library for the [Sphinx](https://sphinxsearch.com/) and [Manticore](https://manticoresearch.com/) search engines.
 
@@ -684,9 +684,9 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for implementing user authentication and authorization.*
 
-* [Json Web Token](https://github.com/lcobucci/jwt) ⭐ 7,479 | 🐛 6 | 🌐 PHP | 📅 2026-11-29 - Json Tokens to authenticate and transmit information.
-* [TwitterOAuth](https://github.com/abraham/twitteroauth) ⭐ 4,297 | 🐛 1 | 🌐 PHP | 📅 2026-11-22 - A Twitter OAuth library.
-* [OAuth 2.0 Client](https://github.com/thephpleague/oauth2-client) ⭐ 3,816 | 🐛 66 | 🌐 PHP | 📅 2026-11-20 - An OAuth 2.0 client library.
+* [Json Web Token](https://github.com/lcobucci/jwt) ⭐ 7,479 | 🐛 7 | 🌐 PHP | 📅 2026-11-30 - Json Tokens to authenticate and transmit information.
+* [TwitterOAuth](https://github.com/abraham/twitteroauth) ⭐ 4,297 | 🐛 1 | 🌐 PHP | 📅 2026-11-30 - A Twitter OAuth library.
+* [OAuth 2.0 Client](https://github.com/thephpleague/oauth2-client) ⭐ 3,815 | 🐛 66 | 🌐 PHP | 📅 2026-11-20 - An OAuth 2.0 client library.
 * [Paseto](https://github.com/paragonie/paseto) ⭐ 3,399 | 🐛 4 | 🌐 PHP | 📅 2025-07-19 - Platform-Agnostic Security Tokens.
 * [PHP oAuthLib](https://github.com/daviddesberg/PHPoAuthLib) ⭐ 1,071 | 🐛 167 | 🌐 PHP | 📅 2024-01-08 - Another OAuth library.
 * [OAuth 1.0 Client](https://github.com/thephpleague/oauth1-client) ⭐ 993 | 🐛 9 | 🌐 PHP | 📅 2026-09-19 - An OAuth 1.0 client library.
@@ -699,20 +699,20 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for working with markup and CSS formats.*
 
-* [Parsedown](https://github.com/erusev/parsedown) ⭐ 15,058 | 🐛 186 | 🌐 PHP | 📅 2026-02-18 - Another Markdown parser.
+* [Parsedown](https://github.com/erusev/parsedown) ⭐ 15,059 | 🐛 186 | 🌐 PHP | 📅 2026-02-18 - Another Markdown parser.
 * [PHP Markdown](https://github.com/michelf/php-markdown) ⭐ 3,458 | 🐛 102 | 🌐 PHP | 📅 2025-06-17 - A Markdown parser.
-* [CommonMark PHP](https://github.com/thephpleague/commonmark) ⭐ 2,981 | 🐛 25 | 🌐 PHP | 📅 2026-11-29 - Highly-extensible Markdown parser which fully supports the [CommonMark spec](https://spec.commonmark.org/).
+* [CommonMark PHP](https://github.com/thephpleague/commonmark) ⭐ 2,981 | 🐛 27 | 🌐 PHP | 📅 2026-11-30 - Highly-extensible Markdown parser which fully supports the [CommonMark spec](https://spec.commonmark.org/).
 * [HTML to Markdown](https://github.com/thephpleague/html-to-markdown) ⭐ 1,908 | 🐛 16 | 🌐 PHP | 📅 2026-11-08 - Converts HTML into Markdown.
-* [PHP CSS Parser](https://github.com/MyIntervals/PHP-CSS-Parser) ⭐ 1,825 | 🐛 168 | 🌐 PHP | 📅 2026-11-27 - A Parser for CSS Files written in PHP.
+* [PHP CSS Parser](https://github.com/MyIntervals/PHP-CSS-Parser) ⭐ 1,825 | 🐛 171 | 🌐 PHP | 📅 2026-11-29 - A Parser for CSS Files written in PHP.
 * [HTML5 PHP](https://github.com/Masterminds/html5-php) ⭐ 1,790 | 🐛 32 | 🌐 HTML | 📅 2026-10-25 - An HTML5 parser and serializer library.
 * [Cebe Markdown](https://github.com/cebe/markdown) ⭐ 1,009 | 🐛 48 | 🌐 HTML | 📅 2022-10-04 - A fast and extensible Markdown parser.
 * [Essence](https://github.com/essence/essence) ⭐ 767 | 🐛 24 | 🌐 PHP | 📅 2023-03-29 - A library for extracting web media.
-* [VObject](https://github.com/sabre-io/vobject) ⭐ 603 | 🐛 130 | 🌐 PHP | 📅 2026-11-01 - A library for parsing VCard and iCalendar objects.
+* [VObject](https://github.com/sabre-io/vobject) ⭐ 604 | 🐛 140 | 🌐 PHP | 📅 2026-11-01 - A library for parsing VCard and iCalendar objects.
 * [Embera](https://github.com/mpratt/Embera) ⭐ 353 | 🐛 4 | 🌐 PHP | 📅 2026-11-17 - An Oembed consumer library.
-* [Shiki PHP](https://github.com/spatie/shiki-php) ⭐ 315 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-05 - A [Shiki](https://github.com/shikijs/shiki) ⭐ 13,958 | 🐛 117 | 🌐 TypeScript | 📅 2026-11-02 code highlighting package in PHP.
+* [Shiki PHP](https://github.com/spatie/shiki-php) ⭐ 315 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-05 - A [Shiki](https://github.com/shikijs/shiki) ⭐ 13,959 | 🐛 117 | 🌐 TypeScript | 📅 2026-11-02 code highlighting package in PHP.
 * [Decoda](https://github.com/milesj/decoda) ⭐ 193 | 🐛 9 | 🌐 PHP | 📅 2022-11-10 - A lightweight markup parser library.
-* [Djot](https://github.com/php-collective/djot-php) ⭐ 25 | 🐛 1 | 🌐 PHP | 📅 2026-11-16 - A PHP parser for [Djot](https://djot.net/), a modern light markup language (successor of Markdown).
-* [Carve](https://github.com/markup-carve/carve-php) ⭐ 7 | 🐛 23 | 🌐 PHP | 📅 2026-11-29 - A PHP parser for [Carve](https://markup-carve.github.io/carve/), a lightweight markup language derived from Markdown and Djot.
+* [Djot](https://github.com/php-collective/djot-php) ⭐ 25 | 🐛 1 | 🌐 PHP | 📅 2026-11-30 - A PHP parser for [Djot](https://djot.net/), a modern light markup language (successor of Markdown).
+* [Carve](https://github.com/markup-carve/carve-php) ⭐ 7 | 🐛 29 | 🌐 PHP | 📅 2026-11-30 - A PHP parser for [Carve](https://markup-carve.github.io/carve/), a lightweight markup language derived from Markdown and Djot.
 
 ### JSON
 
@@ -729,13 +729,13 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [UUID](https://github.com/ramsey/uuid) ⭐ 12,641 | 🐛 21 | 🌐 PHP | 📅 2026-11-16 - A library for generating UUIDs.
 * [Mobile-Detect](https://github.com/serbanghita/Mobile-Detect) ⭐ 10,680 | 🐛 16 | 🌐 PHP | 📅 2026-11-04 - A lightweight PHP class for detecting mobile devices (including tablets).
 * [Agent](https://github.com/jenssegers/agent) ⭐ 4,907 | 🐛 88 | 🌐 PHP | 📅 2024-08-05 - A PHP desktop/mobile user agent parser, based on Mobiledetect.
-* [Device Detector](https://github.com/matomo-org/device-detector) ⭐ 3,563 | 🐛 75 | 🌐 PHP | 📅 2026-11-29 - Another library for parsing user agent strings.
+* [Device Detector](https://github.com/matomo-org/device-detector) ⭐ 3,564 | 🐛 75 | 🌐 PHP | 📅 2026-11-29 - Another library for parsing user agent strings.
 * [Slugify](https://github.com/cocur/slugify) ⭐ 2,893 | 🐛 31 | 🌐 PHP | 📅 2026-11-18 - A library to convert strings to slugs.
 * [SQL Formatter](https://github.com/doctrine/sql-formatter) ⭐ 1,863 | 🐛 16 | 🌐 HTML | 📅 2026-11-27 - A library for formatting SQL statements.
-* [Jieba-PHP](https://github.com/fukuball/jieba-php) ⭐ 1,378 | 🐛 4 | 🌐 PHP | 📅 2025-12-16 - A PHP port of Python's jieba. Chinese text segmentation for natural language processing.
+* [Jieba-PHP](https://github.com/fukuball/jieba-php) ⭐ 1,377 | 🐛 4 | 🌐 PHP | 📅 2025-12-16 - A PHP port of Python's jieba. Chinese text segmentation for natural language processing.
 * [URLify](https://github.com/jbroadway/urlify) ⭐ 671 | 🐛 6 | 🌐 PHP | 📅 2025-04-03 - A PHP port of Django's URLify.js.
 * [Portable ASCII](https://github.com/voku/portable-ascii) ⭐ 579 | 🐛 32 | 🌐 PHP | 📅 2026-11-13 - A library to convert strings to ASCII.
-* [Portable UTF-8](https://github.com/voku/portable-utf8) ⭐ 517 | 🐛 11 | 🌐 PHP | 📅 2026-11-29 - A string manipulation library with UTF-8 safe replacement methods.
+* [Portable UTF-8](https://github.com/voku/portable-utf8) ⭐ 517 | 🐛 11 | 🌐 PHP | 📅 2026-11-30 - A string manipulation library with UTF-8 safe replacement methods.
 * [Color Jizz](https://github.com/mikeemoo/ColorJizz-PHP) ⭐ 286 | 🐛 7 | 🌐 PHP | 📅 2024-11-22 - A library for manipulating and converting colors.
 * [ANSI to HTML5](https://github.com/sensiolabs/ansi-to-html) ⭐ 252 | 🐛 12 | 🌐 PHP | 📅 2025-05-02 - An ANSI to HTML5 converter library.
 * [Stringy](https://github.com/voku/Stringy) ⭐ 180 | 🐛 1 | 🌐 PHP | 📅 2026-11-07 - A string manipulation library with multibyte support.
@@ -747,8 +747,8 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for working with numbers.*
 
-* [MathPHP](https://github.com/markrogoyski/math-php) ⭐ 2,415 | 🐛 58 | 🌐 PHP | 📅 2026-03-09 - A math library for PHP.
-* [Brick Math](https://github.com/brick/math) ⭐ 2,181 | 🐛 2 | 🌐 PHP | 📅 2026-09-25 - A library providing large number support: `BigInteger`, `BigDecimal` and `BigRational`.
+* [MathPHP](https://github.com/markrogoyski/math-php) ⭐ 2,414 | 🐛 58 | 🌐 PHP | 📅 2026-03-09 - A math library for PHP.
+* [Brick Math](https://github.com/brick/math) ⭐ 2,180 | 🐛 1 | 🌐 PHP | 📅 2026-11-29 - A library providing large number support: `BigInteger`, `BigDecimal` and `BigRational`.
 * [IP](https://github.com/darsyn/ip) ⭐ 257 | 🐛 2 | 🌐 PHP | 📅 2026-11-20 - An immutable value object for working with IPv4 and IPv6 addresses.
 * [ByteUnits](https://github.com/gabrielelana/byte-units) ⭐ 168 | 🐛 6 | 🌐 PHP | 📅 2021-01-16 - A library to parse, format and convert byte units in binary and metric systems.
 * [PHP Conversion](https://github.com/cniska/php-conversion) ⭐ 130 | 🐛 5 | 🌐 PHP | 📅 2022-06-15 - Another library for converting between units of measure.
@@ -759,20 +759,20 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries for filtering, sanitizing and validating data.*
 
-* [Respect Validation](https://github.com/Respect/Validation) ⭐ 6,035 | 🐛 30 | 🌐 PHP | 📅 2026-11-29 - A simple validation library.
+* [Respect Validation](https://github.com/Respect/Validation) ⭐ 6,037 | 🐛 31 | 🌐 PHP | 📅 2026-11-30 - A simple validation library.
 * [LibPhoneNumber for PHP](https://github.com/giggsey/libphonenumber-for-php) ⭐ 5,075 | 🐛 1 | 🌐 PHP | 📅 2026-11-26 - A PHP implementation of Google's phone number handling library.
 * [JSON Schema](https://github.com/jsonrainbow/json-schema) ⭐ 3,625 | 🐛 25 | 🌐 PHP | 📅 2026-11-27 - A [JSON Schema](https://json-schema.org/) validation library.
 * [HTML Purifier](https://github.com/ezyang/htmlpurifier) ⭐ 3,353 | 🐛 132 | 🌐 PHP | 📅 2026-11-11 - A standards compliant HTML filter.
 * [Assert](https://github.com/beberlei/assert) ⭐ 2,425 | 🐛 51 | 🌐 PHP | 📅 2026-11-05 - A validation library with a rich set of assertions. Supports assertion chaining and lazy assertions.
 * [Valitron](https://github.com/vlucas/valitron) ⭐ 1,596 | 🐛 55 | 🌐 PHP | 📅 2024-04-16 - Another validation library.
-* [Valinor](https://github.com/CuyZ/Valinor) ⭐ 1,537 | 🐛 30 | 🌐 PHP | 📅 2026-11-19 - A library for mapping to strongly typed value objects.
+* [Valinor](https://github.com/CuyZ/Valinor) ⭐ 1,538 | 🐛 30 | 🌐 PHP | 📅 2026-11-19 - A library for mapping to strongly typed value objects.
 * [ISO-codes](https://github.com/ronanguilloux/IsoCodes) ⭐ 803 | 🐛 5 | 🌐 PHP | 📅 2026-03-20 - A library for validating inputs according to standards from ISO, International Finance, Public Administrations, GS1, Book Industry, Phone numbers & Zipcodes for many countries.
 * [Filterus](https://github.com/ircmaxell/filterus) ⭐ 442 | 🐛 8 | 🌐 PHP | 📅 2018-11-21 - A simple PHP filtering library.
 * [Symfony HTML Sanitizer](https://github.com/symfony/html-sanitizer) ⭐ 287 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - An HTML sanitizer library.
 * [Aura.Filter](https://github.com/auraphp/Aura.Filter) ⭐ 155 | 🐛 0 | 🌐 PHP | 📅 2026-11-10 - Provides tools to validate and sanitize objects and arrays.
 * [MetaYaml](https://github.com/romaricdrigon/MetaYaml) ⭐ 103 | 🐛 8 | 🌐 PHP | 📅 2019-03-16 - A schema validation library that supports YAML, JSON and XML.
 * [Volan](https://github.com/serkin/Volan) ⭐ 44 | 🐛 0 | 🌐 PHP | 📅 2018-06-19 - Another simplified validation library.
-* [CakePHP Validation](https://github.com/cakephp/validation) ⭐ 43 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Another validation library.
+* [CakePHP Validation](https://github.com/cakephp/validation) ⭐ 43 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Another validation library.
 
 ### API
 
@@ -781,7 +781,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [Negotiation](https://github.com/willdurand/Negotiation) ⭐ 1,420 | 🐛 12 | 🌐 PHP | 📅 2023-08-03 - A content negotiation library.
 * [Restler](https://github.com/Luracast/Restler) ⭐ 1,388 | 🐛 33 | 🌐 PHP | 📅 2026-11-04 - A lightweight framework to expose PHP methods as RESTful web API.
 * [Hateoas](https://github.com/willdurand/Hateoas) ⭐ 1,039 | 🐛 33 | 🌐 PHP | 📅 2026-01-10 - A HATEOAS REST web service library.
-* [Jane](https://github.com/janephp/janephp/) ⭐ 693 | 🐛 7 | 🌐 PHP | 📅 2026-11-20 - An OpenApi client generator with validation support.
+* [Jane](https://github.com/janephp/janephp/) ⭐ 693 | 🐛 8 | 🌐 PHP | 📅 2026-11-30 - An OpenApi client generator with validation support.
 * [PackageGenerator](https://github.com/WsdlToPhp/PackageGenerator) ⭐ 433 | 🐛 23 | 🌐 PHP | 📅 2026-11-16 - Package Generator generates a PHP SDK from any WSDL.
 * [HAL](https://github.com/blongden/hal) ⭐ 201 | 🐛 2 | 🌐 PHP | 📅 2026-01-05 - A Hypertext Application Language (HAL) builder library.
 * [Laminas API Tool Skeleton](https://github.com/laminas-api-tools/api-tools-skeleton) ⭐ 52 | 🐛 28 | 🌐 PHP | 📅 2024-04-18 - An API builder built with the Laminas Framework.
@@ -796,7 +796,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [Stash](https://github.com/tedious/Stash) ⭐ 963 | 🐛 34 | 🌐 PHP | 📅 2025-12-27 - Another library for caching.
 * [Lock](https://github.com/php-lock/lock) ⭐ 946 | 🐛 4 | 🌐 PHP | 📅 2026-10-31 - A lock library to provide exclusive execution.
 * [APIx Cache](https://github.com/apix/cache) ⭐ 114 | 🐛 4 | 🌐 PHP | 📅 2022-07-26 - A thin PSR-6 cache wrapper to various caching backends emphasizing cache tagging and indexing.
-* [Laminas Cache](https://github.com/laminas/laminas-cache) ⭐ 107 | 🐛 14 | 🌐 PHP | 📅 2026-11-26 - Another caching library.
+* [Laminas Cache](https://github.com/laminas/laminas-cache) ⭐ 107 | 🐛 14 | 🌐 PHP | 📅 2026-11-30 - Another caching library.
 * [Metaphore](https://github.com/sobstel/metaphore) ⭐ 99 | 🐛 2 | 🌐 PHP | 📅 2024-02-24 - Cache slam defense using a semaphore to prevent dogpile effect.
 * [CakePHP Cache](https://github.com/cakephp/cache) ⭐ 50 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - A caching library.
 
@@ -805,13 +805,13 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries that implement data structure or storage techniques.*
 
 * [Fractal](https://github.com/thephpleague/fractal) ⭐ 3,535 | 🐛 54 | 🌐 PHP | 📅 2025-12-16 - A library for converting complex data structures to JSON output.
-* [Serializer](https://github.com/schmittjoh/serializer) ⭐ 2,341 | 🐛 176 | 🌐 PHP | 📅 2026-11-28 - A library for serializing and de-serializing data.
-* [JsonMapper](https://github.com/cweiske/jsonmapper) ⭐ 1,575 | 🐛 3 | 🌐 PHP | 📅 2026-11-19 - A library that maps nested JSON structures onto PHP classes.
-* [JSON Machine](https://github.com/halaxa/json-machine) ⭐ 1,333 | 🐛 5 | 🌐 PHP | 📅 2026-11-21 - Provides iteration over huge JSONs using simple `foreach`.
+* [Serializer](https://github.com/schmittjoh/serializer) ⭐ 2,341 | 🐛 175 | 🌐 PHP | 📅 2026-11-30 - A library for serializing and de-serializing data.
+* [JsonMapper](https://github.com/cweiske/jsonmapper) ⭐ 1,574 | 🐛 3 | 🌐 PHP | 📅 2026-11-19 - A library that maps nested JSON structures onto PHP classes.
+* [JSON Machine](https://github.com/halaxa/json-machine) ⭐ 1,333 | 🐛 6 | 🌐 PHP | 📅 2026-11-21 - Provides iteration over huge JSONs using simple `foreach`.
 * [YaLinqo](https://github.com/Athari/YaLinqo) ⭐ 449 | 🐛 13 | 🌐 PHP | 📅 2025-10-19 - Yet Another LINQ to Objects for PHP.
 * [msgpack.php](https://github.com/rybakit/msgpack.php) ⭐ 406 | 🐛 1 | 🌐 PHP | 📅 2026-11-28 - A pure PHP implementation of the [MessagePack](https://msgpack.org/) serialization format.
 * [CakePHP Collection](https://github.com/cakephp/collection) ⭐ 91 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - A simple collections library.
-* [Laminas Serializer](https://github.com/laminas/laminas-serializer) ⭐ 36 | 🐛 9 | 🌐 PHP | 📅 2026-11-15 - Another library for serialising and de-serialising data.
+* [Laminas Serializer](https://github.com/laminas/laminas-serializer) ⭐ 36 | 🐛 9 | 🌐 PHP | 📅 2026-11-30 - Another library for serialising and de-serialising data.
 * [DeepClone](https://github.com/symfony/php-ext-deepclone) ⭐ 24 | 🐛 7 | 🌐 C | 📅 2026-11-22 - A PHP extension to export serializable values as plain arrays and reconstruct them.
 
 ### Notifications
@@ -832,7 +832,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 *Libraries for Internationalization (I18n) and Localization (L10n).*
 
 * [Aura.Intl](https://github.com/auraphp/Aura.Intl) ⭐ 90 | 🐛 0 | 🌐 PHP | 📅 2026-09-10 - Provides internationalization (I18N) tools, specifically package-oriented per-locale message translation.
-* [CakePHP I18n](https://github.com/cakephp/i18n) ⭐ 29 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Message translation and localization for dates and numbers.
+* [CakePHP I18n](https://github.com/cakephp/i18n) ⭐ 29 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Message translation and localization for dates and numbers.
 
 ### Serverless
 
@@ -847,7 +847,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries and tools for configuration.*
 
-* [PHP Dotenv](https://github.com/phpdotenv/phpdotenv) ⭐ 13,562 | 🐛 1 | 🌐 PHP | 📅 2026-11-23 - Parse and load environment variables from `.env` files.
+* [PHP Dotenv](https://github.com/phpdotenv/phpdotenv) ⭐ 13,565 | 🐛 1 | 🌐 PHP | 📅 2026-11-23 - Parse and load environment variables from `.env` files.
 * [Symfony Dotenv](https://github.com/symfony/dotenv) ⭐ 3,788 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Parse and load environment variables from `.env` files.
 * [Toml](https://github.com/php-collective/toml) ⭐ 19 | 🐛 2 | 🌐 PHP | 📅 2026-11-11 - A TOML parser and encoder with AST access and error recovery.
 
@@ -857,18 +857,18 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 * [OpenAI Client](https://github.com/openai-php/client) ⭐ 5,836 | 🐛 22 | 🌐 PHP | 📅 2026-11-28 - OpenAI PHP is a supercharged community-maintained PHP API client that allows you to interact with OpenAI API.
 * [OpenAI Client for Laravel](https://github.com/openai-php/laravel) ⭐ 3,765 | 🐛 14 | 🌐 PHP | 📅 2026-10-31 - OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with OpenAI API.
-* [LLPhant](https://github.com/LLPhant/LLPhant) ⭐ 1,719 | 🐛 43 | 🌐 PHP | 📅 2026-11-23 - A comprehensive PHP Generative AI Framework using OpenAI GPT 4. Inspired by Langchain.
+* [LLPhant](https://github.com/LLPhant/LLPhant) ⭐ 1,719 | 🐛 44 | 🌐 PHP | 📅 2026-11-30 - A comprehensive PHP Generative AI Framework using OpenAI GPT 4. Inspired by Langchain.
 * [Instructor for PHP](https://github.com/cognesy/instructor-php) ⭐ 328 | 🐛 2 | 🌐 PHP | 📅 2026-11-29 - Structured data outputs with LLMs, in PHP.
 * [Anthropic for Laravel](https://github.com/mozex/anthropic-laravel) ⭐ 75 | 🐛 1 | 🌐 PHP | 📅 2026-11-13 - A Laravel wrapper for the Anthropic PHP client with Facades, config publishing, and testing fakes.
-* [Anthropic](https://github.com/mozex/anthropic-php) ⭐ 48 | 🐛 1 | 🌐 PHP | 📅 2026-11-06 - A PHP client for the Anthropic API, supporting messages, streaming, tool use, and batch processing.
+* [Anthropic](https://github.com/mozex/anthropic-php) ⭐ 49 | 🐛 1 | 🌐 PHP | 📅 2026-11-06 - A PHP client for the Anthropic API, supporting messages, streaming, tool use, and batch processing.
 * [PHP Mistral AI SDK](https://github.com/SoftCreatR/php-mistral-ai-sdk) ⭐ 19 | 🐛 0 | 🌐 PHP | 📅 2026-11-19 - A powerful and easy-to-use PHP SDK for the Mistral AI API, allowing seamless integration of advanced AI-powered features into your PHP projects.
 
 ### Third Party APIs
 
 *Libraries for accessing third party APIs.*
 
-* [Amazon Web Service SDK](https://github.com/aws/aws-sdk-php) ⭐ 6,207 | 🐛 13 | 🌐 PHP | 📅 2026-11-27 - The official PHP AWS SDK library.
-* [Stripe](https://github.com/stripe/stripe-php) ⭐ 4,037 | 🐛 19 | 🌐 PHP | 📅 2026-11-28 - The official Stripe PHP library.
+* [Amazon Web Service SDK](https://github.com/aws/aws-sdk-php) ⭐ 6,207 | 🐛 14 | 🌐 PHP | 📅 2026-11-30 - The official PHP AWS SDK library.
+* [Stripe](https://github.com/stripe/stripe-php) ⭐ 4,037 | 🐛 19 | 🌐 PHP | 📅 2026-11-29 - The official Stripe PHP library.
 * [Github](https://github.com/KnpLabs/php-github-api) ⭐ 2,203 | 🐛 49 | 🌐 PHP | 📅 2026-10-26 - A library to interface with the Github API.
 * [Twilio](https://github.com/twilio/twilio-php) ⭐ 1,635 | 🐛 62 | 🌐 PHP | 📅 2026-11-23 - The official Twilio PHP REST API.
 * [Mailgun](https://github.com/mailgun/mailgun-php) ⭐ 1,130 | 🐛 4 | 🌐 PHP | 📅 2026-11-27 - The official Mailgun PHP API.
@@ -879,7 +879,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Libraries to help build PHP extensions.*
 
-* [Zephir](https://github.com/zephir-lang/zephir) ⭐ 3,377 | 🐛 53 | 🌐 PHP | 📅 2026-11-29 - A compiled language between PHP and C++ for developing PHP extensions.
+* [Zephir](https://github.com/zephir-lang/zephir) ⭐ 3,377 | 🐛 53 | 🌐 PHP | 📅 2026-11-30 - A compiled language between PHP and C++ for developing PHP extensions.
 * [PHP CPP](https://www.php-cpp.com/) - A C++ library for developing PHP extensions.
 
 ### Miscellaneous
@@ -904,8 +904,8 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Tools to help install and manage PHP on your computer.*
 
-* [PHP Brew](https://github.com/phpbrew/phpbrew) ⭐ 5,522 | 🐛 103 | 🌐 Makefile | 📅 2026-01-28 - A PHP version manager and installer.
-* [Static PHP CLI](https://github.com/crazywhalecc/static-php-cli) ⭐ 1,967 | 🐛 34 | 🌐 PHP | 📅 2026-11-29 - Build or [download](https://dl.static-php.dev/static-php-cli/) static versions of PHP CLI and FPM.
+* [PHP Brew](https://github.com/phpbrew/phpbrew) ⭐ 5,520 | 🐛 103 | 🌐 Makefile | 📅 2026-01-28 - A PHP version manager and installer.
+* [Static PHP CLI](https://github.com/crazywhalecc/static-php-cli) ⭐ 1,969 | 🐛 26 | 🌐 PHP | 📅 2026-11-30 - Build or [download](https://dl.static-php.dev/static-php-cli/) static versions of PHP CLI and FPM.
 * [PHP Build](https://github.com/php-build/php-build) ⭐ 1,047 | 🐛 32 | 🌐 Shell | 📅 2026-11-19 - Another PHP version installer.
 * [Brew PHP Switcher](https://github.com/philcook/brew-php-switcher) ⭐ 1,007 | 🐛 19 | 🌐 Shell | 📅 2026-07-15 - Brew PHP switcher.
 * [Homebrew](https://brew.sh/) - A package manager for macOS.
@@ -914,12 +914,12 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Software and tools for creating and sharing a development environment.*
 
-* [Docker PHP Extension Installer](https://github.com/mlocati/docker-php-extension-installer) ⭐ 5,003 | 🐛 10 | 🌐 Shell | 📅 2026-11-28 - Easily install PHP extensions in Docker containers.
-* [Expose](https://github.com/exposedev/expose) ⭐ 4,576 | 🐛 31 | 🌐 PHP | 📅 2026-10-07 - An open-source PHP tunneling service.
-* [DDEV](https://github.com/ddev/ddev) ⭐ 3,973 | 🐛 215 | 🌐 Go | 📅 2026-11-29 - A local web development environment system for PHP.
+* [Docker PHP Extension Installer](https://github.com/mlocati/docker-php-extension-installer) ⭐ 5,003 | 🐛 10 | 🌐 Shell | 📅 2026-11-30 - Easily install PHP extensions in Docker containers.
+* [Expose](https://github.com/exposedev/expose) ⭐ 4,577 | 🐛 31 | 🌐 PHP | 📅 2026-10-07 - An open-source PHP tunneling service.
+* [DDEV](https://github.com/ddev/ddev) ⭐ 3,973 | 🐛 214 | 🌐 Go | 📅 2026-11-30 - A local web development environment system for PHP.
 * [Takeout](https://github.com/tighten/takeout) ⭐ 1,653 | 🐛 8 | 🌐 PHP | 📅 2026-04-09 - A Docker-based development-only dependency manager.
 * [Solo](https://github.com/soloterm/solo) ⭐ 1,290 | 🐛 27 | 🌐 PHP | 📅 2026-03-17 - A terminal application to manage processes for a Laravel application.
-* [Docksal](https://github.com/docksal/docksal) ⭐ 721 | 🐛 174 | 🌐 Shell | 📅 2026-10-26 - Unified, Docker :whale: powered web development environments for macOS, Windows, and Linux.
+* [Docksal](https://github.com/docksal/docksal) ⭐ 720 | 🐛 174 | 🌐 Shell | 📅 2026-10-26 - Unified, Docker :whale: powered web development environments for macOS, Windows, and Linux.
 * [Ansible](https://www.redhat.com/en/ansible-collaborative) - A radically simple orchestration framework.
 * [Docker](https://www.docker.com/) - A containerization platform.
 * [Lando](https://www.lando.dev/) - Push-button development environments.
@@ -934,7 +934,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Alternative PHP virtual machines.*
 
-* [HHVM](https://github.com/meta/hhvm) ⭐ 18,689 | 🐛 564 | 🌐 C++ | 📅 2026-11-29 - A Virtual Machine, Runtime and JIT for PHP by Facebook.
+* [HHVM](https://github.com/meta/hhvm) ⭐ 18,689 | 🐛 564 | 🌐 C++ | 📅 2026-11-30 - A Virtual Machine, Runtime and JIT for PHP by Facebook.
 * [PeachPie](https://github.com/peachpiecompiler/peachpie) ⭐ 2,489 | 🐛 97 | 🌐 C# | 📅 2026-11-05 - PHP compiler and runtime for .NET and .NET Core.
 * [Hack](https://hacklang.org/) - A programming language for HHVM.
 
@@ -952,11 +952,11 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Web-based applications and tools.*
 
-* [Cachet](https://github.com/cachethq/cachet) ⭐ 15,276 | 🐛 10 | 🌐 PHP | 📅 2026-11-23 - The open source status page system.
-* [Mailpit](https://github.com/axllent/mailpit) ⭐ 11,059 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - An email and SMTP testing tool for developers.
-* [phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin) ⭐ 7,982 | 🐛 983 | 🌐 PHP | 📅 2026-11-29 - A web interface for MySQL/MariaDB.
-* [MailCatcher](https://github.com/sj26/mailcatcher) ⭐ 6,783 | 🐛 40 | 🌐 Ruby | 📅 2026-11-10 - A web tool for capturing and viewing emails.
-* [Lychee](https://github.com/LycheeOrg/Lychee) ⭐ 4,338 | 🐛 18 | 🌐 PHP | 📅 2026-11-29 - An easy to use and great looking photo-management-system.
+* [Cachet](https://github.com/cachethq/cachet) ⭐ 15,275 | 🐛 9 | 🌐 PHP | 📅 2026-11-30 - The open source status page system.
+* [Mailpit](https://github.com/axllent/mailpit) ⭐ 11,077 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - An email and SMTP testing tool for developers.
+* [phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin) ⭐ 7,982 | 🐛 986 | 🌐 PHP | 📅 2026-11-30 - A web interface for MySQL/MariaDB.
+* [MailCatcher](https://github.com/sj26/mailcatcher) ⭐ 6,785 | 🐛 40 | 🌐 Ruby | 📅 2026-11-10 - A web tool for capturing and viewing emails.
+* [Lychee](https://github.com/LycheeOrg/Lychee) ⭐ 4,340 | 🐛 21 | 🌐 PHP | 📅 2026-11-30 - An easy to use and great looking photo-management-system.
 * [phpRedisAdmin](https://github.com/ErikDubbelboer/phpRedisAdmin) ⭐ 3,175 | 🐛 12 | 🌐 PHP | 📅 2026-10-24 - A simple web interface to manage [Redis](https://redis.io/) databases.
 * [PHP Queue](https://github.com/CoderKungfu/php-queue) ⭐ 664 | 🐛 5 | 🌐 PHP | 📅 2026-11-12 - An application for managing queueing backends.
 * [3V4L](https://3v4l.org/) - An online PHP & HHVM shell.
@@ -968,7 +968,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 *Infrastructure for providing PHP applications and services.*
 
-* [RoadRunner](https://github.com/roadrunner-server/roadrunner) ⭐ 8,525 | 🐛 30 | 🌐 Go | 📅 2026-11-29 - High-performance PHP application server, load-balancer and process manager.
+* [RoadRunner](https://github.com/roadrunner-server/roadrunner) ⭐ 8,523 | 🐛 30 | 🌐 Go | 📅 2026-11-29 - High-performance PHP application server, load-balancer and process manager.
 * [php-pm](https://github.com/php-pm/php-pm) ⭐ 6,534 | 🐛 33 | 🌐 PHP | 📅 2023-12-08 - A process manager, supercharger and load balancer for PHP applications.
 * [appserver.io](https://github.com/appserver-io/appserver) ⭐ 961 | 🐛 90 | 🌐 JavaScript | 📅 2023-04-15 - A multithreaded application server for PHP, written in PHP.
 
@@ -1063,4 +1063,4 @@ Various resources, such as books, websites and articles, for improving your PHP 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
